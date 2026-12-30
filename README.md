@@ -28,6 +28,9 @@ I designed and developed the theme from scratch for Sitekeya: the magazine-style
 - Global colors, typography and spacing editable in the WordPress Site Editor
 - Two color styles: the default Hearth palette and Sandstone
 - Self-hosted fonts and translation support
+- Customer testimonials with star ratings: testimonial, reviews summary and reviews grid patterns, plus a Reviews page template
+- Built-in basic SEO: meta description, canonical URL, Open Graph and Twitter cards, structured data and breadcrumbs, switched off automatically when an SEO plugin is active
+- No required plugins and no page builder; 6 months of free support with purchase
 
 ## Related live project
 
